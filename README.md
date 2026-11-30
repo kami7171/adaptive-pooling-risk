@@ -1,6 +1,6 @@
-# Replication materials for Enforcing Constraints after Adaptive Pooling
+# Replication materials for Constraint Enforcement after Adaptive Pooling: Individual and Aggregate Risk Trade-offs
 
-These files accompany *Enforcing Constraints after Adaptive Pooling: Risk for Individual Responses and Their Mean*, by Chengwen Tu and Xiaofei Xu. Table and section numbers refer to the 35-page merged manuscript dated 30 November 2026 and its accompanying appendices. See the [exhibit index](docs/EXHIBITS.md) for a file-by-file guide and the [verification record](docs/VERIFICATION.md) for the runs checked for this distribution.
+These files accompany *Constraint Enforcement after Adaptive Pooling: Individual and Aggregate Risk Trade-offs*, by Chengwen Tu and Xiaofei Xu. Table and section numbers refer to the 35-page merged manuscript dated 30 November 2026 and its accompanying appendices. See the [exhibit index](docs/EXHIBITS.md) for a file-by-file guide and the [verification record](docs/VERIFICATION.md) for the runs checked for this distribution.
 
 Both estimators start from the same fitted inputs and pooling weights. J enforces the full constraints jointly. P preserves the pooled response after any required interval clipping and refits the remaining coordinates on that slice. Code names such as `joint`, `ind`, and `grp` refer to J, average individual loss, and panel-mean loss, respectively.
 

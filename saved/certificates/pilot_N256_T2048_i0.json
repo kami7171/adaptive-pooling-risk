@@ -1,0 +1,27 @@
+{
+  "index": "N256_T2048_i0",
+  "panel": "N256_T2048_r0000",
+  "asset": 0,
+  "T": 2048,
+  "n0": 304,
+  "upper_decimal": "0.00499886765928925924788374014025036407",
+  "upper_binary_outward": 0.00499886765928926,
+  "global_lower": 0.004511923982333655,
+  "gap_upper": 0.00048694367695560544,
+  "target_1_over_T": 0.00048828125,
+  "passed": true,
+  "status": "certified",
+  "evaluations": 1889,
+  "remaining_boxes": 779,
+  "reductions": [
+    89,
+    69
+  ],
+  "seconds": 3.1514963999943575,
+  "checkpoints": [],
+  "unchanged_candidate": true,
+  "original_K": true,
+  "scope": "one fixed observed pilot sample; no stochastic/global-in-sample-distribution certification",
+  "candidate_proxy_distance": 0.0,
+  "proxy_not_applied_to_program": true
+}

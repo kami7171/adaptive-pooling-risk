@@ -1,0 +1,546 @@
+[
+  {
+    "beta": 0.2592431433745178,
+    "D": 0.4907568566254822,
+    "r": 0.1,
+    "v": [
+      0.23833924595422468,
+      0.23833924595422473
+    ],
+    "chi": [
+      0.6340494060259754,
+      0.6340494060259756
+    ],
+    "omega": [
+      0.4959594575669642,
+      0.4959594575669643
+    ],
+    "gram_entry_error_upper": 5.0662858828019365e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.0039426644737441405,
+      1.0429805720208698
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009652319778890773,
+      2.5533955707764253
+    ],
+    "N": 64,
+    "T": 2048,
+    "type": 0,
+    "sign": -1,
+    "shift_exact": "-2664154691661465/288230376151711744",
+    "v_relative_change": -0.0016655933002490686
+  },
+  {
+    "beta": 0.2407568566254822,
+    "D": 0.5092431433745178,
+    "r": 0.1,
+    "v": [
+      0.23909395273468245,
+      0.2390939527346825
+    ],
+    "chi": [
+      0.6552001095940848,
+      0.6552001095940851
+    ],
+    "omega": [
+      0.4915959152044807,
+      0.49159591520448087
+    ],
+    "gram_entry_error_upper": 3.410433512008812e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003963032190094838,
+      1.0433438556480648
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009648958921661262,
+      2.540272579535858
+    ],
+    "N": 64,
+    "T": 2048,
+    "type": 0,
+    "sign": 1,
+    "shift_exact": "2664154691661465/288230376151711744",
+    "v_relative_change": 0.0014956558800276465
+  },
+  {
+    "beta": 0.2592431433745178,
+    "D": 0.4907568566254822,
+    "r": 0.2,
+    "v": [
+      0.9582452742604678,
+      0.958245274260531
+    ],
+    "chi": [
+      0.6835891921395437,
+      0.6835891921396963
+    ],
+    "omega": [
+      1.7105271963178228,
+      1.7105271963181612
+    ],
+    "gram_entry_error_upper": 1.7174115444226606e-17,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009468392433477482,
+      1.0551034237805799
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.038953990241091904,
+      4.340809568472467
+    ],
+    "N": 64,
+    "T": 2048,
+    "type": 1,
+    "sign": -1,
+    "shift_exact": "-2664154691661465/288230376151711744",
+    "v_relative_change": -0.002420097815123645
+  },
+  {
+    "beta": 0.2407568566254822,
+    "D": 0.5092431433745178,
+    "r": 0.2,
+    "v": [
+      0.9626954199876239,
+      0.9626954199876543
+    ],
+    "chi": [
+      0.6991363779020638,
+      0.6991363779021362
+    ],
+    "omega": [
+      1.7109921930485932,
+      1.7109921930487533
+    ],
+    "gram_entry_error_upper": 8.436597456283611e-18,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009587976023066122,
+      1.0551195183036886
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.03895339604689377,
+      4.286669926417683
+    ],
+    "N": 64,
+    "T": 2048,
+    "type": 1,
+    "sign": 1,
+    "shift_exact": "2664154691661465/288230376151711744",
+    "v_relative_change": 0.0022127201683663777
+  },
+  {
+    "beta": 0.2546215716872589,
+    "D": 0.4953784283127411,
+    "r": 0.1,
+    "v": [
+      0.23854325110455207,
+      0.23854325110455213
+    ],
+    "chi": [
+      0.6392803583115868,
+      0.639280358311587
+    ],
+    "omega": [
+      0.49493460335197637,
+      0.4949346033519765
+    ],
+    "gram_entry_error_upper": 4.577108538893646e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003947488485659571,
+      1.043072340575968
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009651470576582364,
+      2.5502752043198846
+    ],
+    "N": 64,
+    "T": 8192,
+    "type": 0,
+    "sign": -1,
+    "shift_exact": "-2664154691661465/576460752303423488",
+    "v_relative_change": -0.0008110745242900785
+  },
+  {
+    "beta": 0.2453784283127411,
+    "D": 0.5046215716872589,
+    "r": 0.1,
+    "v": [
+      0.23892037623712253,
+      0.2389203762371226
+    ],
+    "chi": [
+      0.6498566596285436,
+      0.6498566596285438
+    ],
+    "omega": [
+      0.4927526035274565,
+      0.4927526035274566
+    ],
+    "gram_entry_error_upper": 3.7555250602906516e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003957672171973978,
+      1.0432539927575004
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009649790055158624,
+      2.5437129622827297
+    ],
+    "N": 64,
+    "T": 8192,
+    "type": 0,
+    "sign": 1,
+    "shift_exact": "2664154691661465/576460752303423488",
+    "v_relative_change": 0.00076859396030593
+  },
+  {
+    "beta": 0.2546215716872589,
+    "D": 0.4953784283127411,
+    "r": 0.2,
+    "v": [
+      0.9594330213497848,
+      0.9594330213498372
+    ],
+    "chi": [
+      0.6873774693867212,
+      0.6873774693868472
+    ],
+    "omega": [
+      1.7110138054166901,
+      1.7110138054169695
+    ],
+    "gram_entry_error_upper": 1.431347799389463e-17,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009496783377937603,
+      1.0551053305660771
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.038953919843472344,
+      4.327832576319864
+    ],
+    "N": 64,
+    "T": 8192,
+    "type": 1,
+    "sign": -1,
+    "shift_exact": "-2664154691661465/576460752303423488",
+    "v_relative_change": -0.0011835953694526724
+  },
+  {
+    "beta": 0.2453784283127411,
+    "D": 0.5046215716872589,
+    "r": 0.2,
+    "v": [
+      0.9616570765286707,
+      0.961657076528707
+    ],
+    "chi": [
+      0.6951526248740316,
+      0.6951526248741184
+    ],
+    "omega": [
+      1.711243905115247,
+      1.7112439051154393
+    ],
+    "gram_entry_error_upper": 1.0032859187946977e-17,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009556579285840928,
+      1.0551134450224586
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.03895362026442239,
+      4.3007531506787195
+    ],
+    "N": 64,
+    "T": 8192,
+    "type": 1,
+    "sign": 1,
+    "shift_exact": "2664154691661465/576460752303423488",
+    "v_relative_change": 0.0011317541630675443
+  },
+  {
+    "beta": 0.25653588935960103,
+    "D": 0.49346411064039897,
+    "r": 0.1,
+    "v": [
+      0.23846002099245675,
+      0.2384600209924568
+    ],
+    "chi": [
+      0.6371089067034099,
+      0.6371089067034101
+    ],
+    "omega": [
+      0.49536448407293393,
+      0.49536448407293404
+    ],
+    "gram_entry_error_upper": 4.772691682466774e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003945468663504223,
+      1.0430344040167936
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009651821613502372,
+      2.551580778587289
+    ],
+    "N": 256,
+    "T": 2048,
+    "type": 0,
+    "sign": -1,
+    "shift_exact": "-3767683697207555/576460752303423488",
+    "v_relative_change": -0.0011597014751121293
+  },
+  {
+    "beta": 0.24346411064039897,
+    "D": 0.506535889359601,
+    "r": 0.1,
+    "v": [
+      0.2389934640683594,
+      0.23899346406835945
+    ],
+    "chi": [
+      0.6520656079201069,
+      0.6520656079201071
+    ],
+    "omega": [
+      0.49227877807942483,
+      0.49227877807942494
+    ],
+    "gram_entry_error_upper": 3.607814364064589e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003959870651921948,
+      1.0432912941090313
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009649445041054625,
+      2.5423007186938507
+    ],
+    "N": 256,
+    "T": 2048,
+    "type": 0,
+    "sign": 1,
+    "shift_exact": "3767683697207555/576460752303423488",
+    "v_relative_change": 0.0010747378198399105
+  },
+  {
+    "beta": 0.25653588935960103,
+    "D": 0.49346411064039897,
+    "r": 0.2,
+    "v": [
+      0.9589472649888559,
+      0.9589472649889125
+    ],
+    "chi": [
+      0.6858001269739837,
+      0.68580012697412
+    ],
+    "omega": [
+      1.7108425341350224,
+      1.710842534135325
+    ],
+    "gram_entry_error_upper": 1.5429753464899078e-17,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009484901116819633,
+      1.0551043600773655
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.0389539556734252,
+      4.3332542919617385
+    ],
+    "N": 256,
+    "T": 2048,
+    "type": 1,
+    "sign": -1,
+    "shift_exact": "-3767683697207555/576460752303423488",
+    "v_relative_change": -0.0016892913494229722
+  },
+  {
+    "beta": 0.24346411064039897,
+    "D": 0.506535889359601,
+    "r": 0.2,
+    "v": [
+      0.9620930337318616,
+      0.9620930337318953
+    ],
+    "chi": [
+      0.6967951207659394,
+      0.6967951207660198
+    ],
+    "omega": [
+      1.7111690748647588,
+      1.7111690748649369
+    ],
+    "gram_entry_error_upper": 9.334720461428461e-18,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009569463362973684,
+      1.0551158039816992
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.038953533174453554,
+      4.294962728246393
+    ],
+    "N": 256,
+    "T": 2048,
+    "type": 1,
+    "sign": 1,
+    "shift_exact": "3767683697207555/576460752303423488",
+    "v_relative_change": 0.0015856067995445589
+  },
+  {
+    "beta": 0.2532679446798005,
+    "D": 0.4967320553201995,
+    "r": 0.1,
+    "v": [
+      0.2386010287081818,
+      0.23860102870818187
+    ],
+    "chi": [
+      0.640819792148493,
+      0.6408197921484933
+    ],
+    "omega": [
+      0.4946260565283317,
+      0.49462605652833186
+    ],
+    "gram_entry_error_upper": 4.444479309753532e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003948935199743589,
+      1.0430991011106279
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009651222969703393,
+      2.549340897001686
+    ],
+    "N": 256,
+    "T": 8192,
+    "type": 0,
+    "sign": -1,
+    "shift_exact": "-3767683697207555/1152921504606846976",
+    "v_relative_change": -0.00056906079545882
+  },
+  {
+    "beta": 0.24673205532019948,
+    "D": 0.5032679446798005,
+    "r": 0.1,
+    "v": [
+      0.23886766954766003,
+      0.2388676695476601
+    ],
+    "chi": [
+      0.6482984784030952,
+      0.6482984784030954
+    ],
+    "omega": [
+      0.49308312272401855,
+      0.49308312272401866
+    ],
+    "gram_entry_error_upper": 3.8642764270057946e-22,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.003956136133095836,
+      1.0432275498214547
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.009650034650675035,
+      2.544700603221628
+    ],
+    "N": 256,
+    "T": 8192,
+    "type": 0,
+    "sign": 1,
+    "shift_exact": "3767683697207555/1152921504606846976",
+    "v_relative_change": 0.0005478208293725473
+  },
+  {
+    "beta": 0.2532679446798005,
+    "D": 0.4967320553201995,
+    "r": 0.2,
+    "v": [
+      0.9597712360630096,
+      0.9597712360630593
+    ],
+    "chi": [
+      0.6884997350727196,
+      0.6884997350728388
+    ],
+    "omega": [
+      1.711109168399993,
+      1.7111091684002575
+    ],
+    "gram_entry_error_upper": 1.3577535649671932e-17,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009505289611328956,
+      1.0551061678926243
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.03895388892985228,
+      4.3239596218410234
+    ],
+    "N": 256,
+    "T": 8192,
+    "type": 1,
+    "sign": -1,
+    "shift_exact": "-3767683697207555/1152921504606846976",
+    "v_relative_change": -0.0008314974154134402
+  },
+  {
+    "beta": 0.24673205532019948,
+    "D": 0.5032679446798005,
+    "r": 0.2,
+    "v": [
+      0.9613437606245205,
+      0.961343760624559
+    ],
+    "chi": [
+      0.6939977843660539,
+      0.6939977843661456
+    ],
+    "omega": [
+      1.7112715908271803,
+      1.7112715908273834
+    ],
+    "gram_entry_error_upper": 1.0560969918957713e-17,
+    "midpoint_asymmetry_before_exact_symmetrization": 5e-324,
+    "all_population_guards_interior": true,
+    "gram_eigenvalue_enclosure": [
+      0.009547572187521305,
+      1.0551119135961133
+    ],
+    "covariance_eigenvalue_enclosure": [
+      0.03895367680306966,
+      4.304810444587135
+    ],
+    "N": 256,
+    "T": 8192,
+    "type": 1,
+    "sign": 1,
+    "shift_exact": "3767683697207555/1152921504606846976",
+    "v_relative_change": 0.0008055770793817807
+  }
+]

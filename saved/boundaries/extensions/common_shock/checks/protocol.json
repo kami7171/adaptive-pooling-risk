@@ -1,0 +1,91 @@
+{
+  "seed": 2026111611,
+  "N": [
+    64,
+    256,
+    4096
+  ],
+  "replications": 4096,
+  "batch": 64,
+  "alpha": [
+    0.0,
+    2.0
+  ],
+  "v": 1.0,
+  "omega": 1.0,
+  "chi": 1.0,
+  "cases": [
+    {
+      "name": "independent",
+      "Lambda": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "target_common",
+      "Lambda": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "aligned_common",
+      "Lambda": [
+        [
+          0.5,
+          0.75
+        ],
+        [
+          0.75,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "opposed_common",
+      "Lambda": [
+        [
+          0.5,
+          -0.75
+        ],
+        [
+          -0.75,
+          1.5
+        ]
+      ]
+    }
+  ],
+  "definition": "within-unit covariance diag(v,omega), off-diagonal covariance Lambda/sqrt(N); common 2-vector factor plus independent residual with covariance diag(v,omega)-Lambda/sqrt(N)",
+  "calibration": "unchanged centered positive-part MOM subtracts known marginal v; estimated arithmetic center; full feasible J versus fixed-target nuisance slice P, including zero branch",
+  "h": "balanced +/- sqrt(alpha)*N^-1/4",
+  "pairing": "same common and idiosyncratic standard Gaussian arrays across all covariance and alpha cases at each N",
+  "statistics": "direct paired and conditional-normal integrated individual differences; direct and Stein group differences; all MSEs and complete feasibility; per-replicate summaries saved; pointwise 95% normal MC intervals, not simultaneous confirmatory tests",
+  "fixed_correlation": "analytic noncentral chi-square zero probabilities at common target variance 0.05 and 0.1, same N and alpha; no extra stochastic simulations",
+  "dynamic_population": {
+    "seed": 2026111612,
+    "blocks": 512,
+    "burn": 512,
+    "length": 4096,
+    "beta": 0.25,
+    "gamma": 0.25,
+    "D": 0.5,
+    "source_amplitude": 0.2,
+    "receiver_amplitude": 0.1,
+    "common_innovation_probability": "eta/sqrt(N), eta=1 in the limiting covariance coefficient",
+    "calculation": "at rho=0 run paired independent receivers with identical source, estimate cross-feature moment and transform with saved certified marginal Gram; no estimator refit, new truth search or full dynamic risk simulation"
+  },
+  "stop": "24 Gaussian cells once, finite covariance interface and population diagnostic only; no parameter tuning, no source persistence, estimated scales, new estimator or financial application"
+}

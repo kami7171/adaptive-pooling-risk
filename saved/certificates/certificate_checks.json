@@ -1,0 +1,11 @@
+{
+  "fixed_pilot_cases": 8,
+  "all_pilot_passed": true,
+  "arithmetic_paths": 8,
+  "all_arithmetic_fixed_inputs_certified": true,
+  "postprocessing_panels": 8,
+  "all_post_exact_KKT": true,
+  "local_population_configurations": 16,
+  "all_population_guards_interior": true,
+  "general_numerical_moment_or_failure_tail_certification": false
+}

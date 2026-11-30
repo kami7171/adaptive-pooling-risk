@@ -1,0 +1,121 @@
+{
+  "status": "frozen before new comparison execution",
+  "scope": "conditional Gaussian checks, not new full dynamic program experiments",
+  "seed": 2026111605,
+  "N": [
+    64,
+    256,
+    4096
+  ],
+  "replications": 8192,
+  "batch": 128,
+  "families": [
+    {
+      "name": "dynamic_base",
+      "v": [
+        0.23873688450958622,
+        0.9605699474916976
+      ],
+      "omega": [
+        0.49386557581580376,
+        1.7112519032710956
+      ],
+      "chi": [
+        0.6445497618991317,
+        0.6912324729475916
+      ],
+      "a": [
+        1.3997784996559606,
+        1.3997784996559606
+      ],
+      "z": [
+        [
+          0,
+          0
+        ],
+        [
+          0.5,
+          1
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "status": "covariance centers from existing certified legal dynamic base; local paths justified analytically"
+    },
+    {
+      "name": "opposite",
+      "v": [
+        1,
+        1.21
+      ],
+      "omega": [
+        1,
+        1.44
+      ],
+      "chi": [
+        1,
+        -1.2
+      ],
+      "a": [
+        2.2199549544979513,
+        2.2199549544979513
+      ],
+      "z": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          1
+        ],
+        [
+          1,
+          0.5
+        ]
+      ],
+      "status": "Gaussian positive-definite example only; no negative-coupling dynamic witness claimed"
+    },
+    {
+      "name": "allocation",
+      "v": [
+        1,
+        1
+      ],
+      "omega": [
+        1,
+        1
+      ],
+      "chi": [
+        1,
+        0.1
+      ],
+      "a": [
+        0,
+        4
+      ],
+      "z": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "status": "Gaussian positive-definite example only"
+    }
+  ],
+  "design": "equal types; balanced plus/minus h within each type; h magnitude sqrt(a_g) N^(-1/4); actual common MOM and estimated grand center; integrate independent nuisance normal positive parts exactly conditional on entire target vector",
+  "pairing": "one target stream per family and N reused across slack pairs; no stream replacement, no sample or parameter tuning after output",
+  "intervals": "normal Monte Carlo intervals: pointwise 95%, plus Bonferroni 95% across all 54 individual/group cell differences; integration removes nuisance simulation variance, not finite-N bias",
+  "retain": "all 27 cells, all 8192 conditional replicate summaries per cell, all errors, zero branches, cross and square components, group mean bias",
+  "stop": "no significance requirement; no added runs or dynamic experiments to rescue signs"
+}

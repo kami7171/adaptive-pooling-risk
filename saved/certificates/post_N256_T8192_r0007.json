@@ -1,0 +1,17 @@
+{
+  "N": 256,
+  "T": 8192,
+  "rep": 7,
+  "rows": 256,
+  "zero": true,
+  "zero_branch_agrees": true,
+  "all_exact_KKT": true,
+  "max_target_error": 2.688821387764051e-17,
+  "scaled_rootNT_target_error": 3.8938292975357627e-14,
+  "center_error": 2.688821387764051e-17,
+  "scaled_variance_error": 0.0,
+  "exact_infeasible_saved_rows": 8,
+  "max_feasibility_violation": 2.7755575615628914e-17,
+  "max_repair_distance": 2.072007547664373e-17,
+  "scope": "conditional on saved dyadic carriers and symmetrized covariance inputs; exact MOM and exact quadratic postprocessing solution"
+}

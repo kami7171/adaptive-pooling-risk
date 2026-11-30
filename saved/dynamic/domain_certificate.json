@@ -1,0 +1,29 @@
+{
+  "same_K_as_previous": true,
+  "source_min": 0.8,
+  "protected_additive_floor": 0.11,
+  "derivation": "1-beta-gamma-.2D =1-(beta+gamma+.45D)+.25D >= .08+.25*.12=.11",
+  "mean_contraction_max": 0.88,
+  "filter_beta_max": 0.64,
+  "center_interval": [
+    0.18,
+    0.58
+  ],
+  "center_slice": "beta=gamma=.12 and D in [.18,.58] is inside K and beta+gamma+D<=.82<1",
+  "gram_guard": [
+    1e-07,
+    10000.0
+  ],
+  "variance_guard": [
+    0.001,
+    0.2
+  ],
+  "covariance_guard": [
+    1e-05,
+    100000000.0
+  ],
+  "population_guard_interior": true,
+  "population_targets_distinct": true,
+  "strict_conflict": "a1=a2=2nu gives c=r=2, F(2)<0; certified chi1,chi2>0 implies Dstar>0",
+  "scope": "population and analytic support proof; actual trials and numerical paths checked separately"
+}

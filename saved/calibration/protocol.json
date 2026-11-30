@@ -1,0 +1,78 @@
+{
+  "created_utc": "2026-11-17T01:44:38.517326+00:00",
+  "status": "LOCKED_BEFORE_RANDOM_OUTCOMES",
+  "N": 6,
+  "T": 412,
+  "n0": 91,
+  "L": 503,
+  "replications": 128,
+  "configurations": [
+    "anchor",
+    "half_unpool"
+  ],
+  "maximum_complete_receiver_fits": 1536,
+  "receivers": [
+    "ADBE",
+    "CRM",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "ORCL"
+  ],
+  "parameters": "two calibrated endpoints q and(q+U)/2 for beta,gamma,D; m comes from respective normalized empirical innovation law",
+  "parameter_range_scope": "convex segment in beta,gamma,D has strictly positive H and K margins by endpoint convexity; no risk claim over whole segment, no confidence-region interpretation",
+  "source": "exact observed503-value VIX lag path, conditioned upon; no simulated independent-source substitute",
+  "initialization": "observed normalized first-date y_i0, lambda_i0=1, held fixed across replications",
+  "scale": "condition on observed reference scales; no within-replication renormalization, no claim about estimated-scale unconditional risk",
+  "innovation": "uniform finite law on412 jointly sampled six-dimensional residual innovation vectors, each margin divided by original mean; iid across simulated dates; independent draws given source path",
+  "innovation_truth": "m_i=mean(log(pool_i)); positive normalized finite empirical support, E zeta_i=1 up to stored arithmetic precision",
+  "conditioning": "risk conditional on fitted laws, source path, scales and starts; not bootstrap coverage or true market parameters",
+  "RNG": {
+    "generator": "numpy PCG64",
+    "seed": 2026111707,
+    "replication_seed_rule": "SeedSequence([2026111707,r])",
+    "draw": "503 iid row indices in0..411, reused for both parameter configurations; replications independent"
+  },
+  "same_information": "each panel fits upstream once per receiver, then actual same-sample MOM, center and same estimated covariance go to both feasible rules",
+  "comparison_family": {
+    "primary": [
+      "anchor:ind",
+      "anchor:grp",
+      "half_unpool:ind",
+      "half_unpool:grp"
+    ],
+    "level": 0.95,
+    "interval": "paired sample mean +/- t_(R-1,1-.05/(2*4))*MCSE; approximate simultaneous Monte Carlo intervals, not exact finite-MC coverage or financial parameter inference",
+    "MSE_level_intervals": "ordinary pointwise95% Monte Carlo t intervals, descriptive secondary",
+    "frequency_intervals": "pointwise Wilson95% for panel event frequencies"
+  },
+  "risk": "ind=mean_i(Dhat_i-D_i)^2; grp=(mean_i Dhat_i-mean_i D_i)^2; main delta joint-P, within-panel paired",
+  "diagnostics": [
+    "q target risk and clipping",
+    "H and K activation separately",
+    "shared zero-strength",
+    "target changes and cross-term/squared-correction decomposition",
+    "auxiliary-coordinate MSE only descriptive",
+    "all numerical failures and exact-domain/QP diagnostics"
+  ],
+  "pilot_budget": "total262143 including initial/refined bounds and Decimal point probes, gap<=1/T",
+  "failure_policy": "no seed replacement or refit; output failure leaves all-six panel unresolved; retain all candidate outputs including uncertified pilots with explicit labels; full-grid feasible-loss envelopes for missing/unadmitted panels; never silently condition main conclusions on successful panels",
+  "runtime_manifest": {
+    "certify_complete.py": "5961467d36bd657c59acf54784c70b65b177d609ab6631dbcb2c4f5c0f503078",
+    "certify_fast.py": "47d4f4dc81b0af94e943136f7deab5a291e2b533c6036761f336fac1a1751d2d",
+    "certify_monotone.py": "beef60fa96e74428b6d03a56f9116effe018533ea4c43cfd995c4051c1cfecc5",
+    "core_realdata.py": "794cedf3f77c6ce04a80bbd909c45afe52b830037a555d7ee7bb66a73fe268b3",
+    "exact_qp.py": "8307f853652cceee620cb6057d1a83b20558c195222d7b648622d6e07584573c",
+    "guard_support.py": "f115d6ca2c47ef29be3dd80614af55abceec473fdfbbd07669a0ad9288fd053e",
+    "interval_fast.py": "36a8082b5195ddbeb83a696a5aff17d5d6980cd463400f658d1af2a4a8ab1a3d",
+    "pilot_certificate.py": "d7e043f3f9c415489388999f51c0653e629536ef295dfca06b327df7d5f66c06",
+    "protected_domain_config.json": "191c53b61fbc1a23f1829bf2db35314485a9c28cea2f871883bdddefa6afd720"
+  },
+  "inputs_sha256": "adf52c6290851cc75d5426e0cc8ea76b686f707b6fc3afddecde980ef1a5dfa8",
+  "provenance": {
+    "previous_protocol_sha": "3de5b08b106d5279e836b5441a7540775f83f0c79aee7d26dd79aada451cc682",
+    "previous_inputs_sha": "f20662a0c42126b50de7ac2b2aa30d9eb1abbb75f7ff47adf6f87c03b4640149",
+    "previous_outputs_sha": "a76b545ca0efd1f22bd9d195c85164be3f84a29c6ebfb5bd37d5bdb62bc5a344"
+  },
+  "stopping": "128 repetitions per fixed endpoint, audit and report; no extra runs for significance, no new market sample or manuscript edit"
+}

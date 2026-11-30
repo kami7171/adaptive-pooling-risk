@@ -1,0 +1,61 @@
+{
+  "title": "One certified two-type dynamic configuration; unchanged GAPD with admissible variance guard",
+  "base": {
+    "beta": 0.25,
+    "gamma": 0.25,
+    "D": 0.5,
+    "delta": 0.2,
+    "innovation_r": [
+      0.1,
+      0.2
+    ]
+  },
+  "N": [
+    64,
+    256
+  ],
+  "T": [
+    2048,
+    8192
+  ],
+  "replications": 512,
+  "c": 2.0,
+  "a": 1.3997784996559606,
+  "nu": 0.6998892498279803,
+  "seed_root": 26111371,
+  "benchmark_seed_root": 26111370,
+  "gaussian_seed_root": 26111372,
+  "seed_rule": "SeedSequence([root,N,T,rep]); independent panels across all cells; source shared within each panel only",
+  "type_rule": "i mod 2; balanced sign (-1)^floor(i/2) within each type",
+  "local_path": "h=+/-sqrt(a)*N^(-1/4); beta=.25-h/sqrt(T); gamma=.25; D=.5+h/sqrt(T); m=.5 log(1-r^2)",
+  "source": "independent equal-probability 1 +/- .2; receiver innovations independently 1 +/- r",
+  "initialization": "y0=lambda0=1; floor(T^.75) pilot observations, adjacent T main observations",
+  "core_original_sha256": "0a8d8fa2847f5920a1b0c22e5bc1584c08529d5d603a179deeb8c52131dedb92",
+  "core_sha256": "dd3bf3fbe09369a08e48da153f7bf4236aef561fb4def435de05429842b1c442",
+  "core_configuration_change": "Only variance guard [0.05,20] -> [0.001,0.2]; all other protection, starts, scoring, covariance, MOM, QP and zero rules unchanged.",
+  "primary": "N*T times paired average individual-risk difference; N*T times paired group-mean-risk difference",
+  "intervals": "Approximate 95% simultaneous Bonferroni t intervals across 8 paired mean differences; panel is independent sampling unit; 511 degrees of freedom.",
+  "failure_rule": "No omission or replacement; every seed retained. A code repair requires documented amendment and exact-seed rerun. No performance-dependent parameter or replication changes.",
+  "diagnostics": [
+    "cross and squared displacement for both losses",
+    "center and noncenter group cross terms",
+    "zero strength and center clipping",
+    "type covariance and weight errors",
+    "other K face activity versus the single binding plane",
+    "optimizer trials, positivity, pilot stationarity, score arithmetic and exact postprocessing probes"
+  ],
+  "oracle_replay": "Diagnostic only: replay the same saved carriers with the fixed population covariance, shared actual MOM, and same final QP. Not proposed as an estimator or counted as new method evidence.",
+  "gaussian_reference": {
+    "replications": 131072,
+    "N": [
+      64,
+      256
+    ],
+    "conditional_nuisance_integration": true
+  },
+  "numerical_probes": "Rep0, each cell, first unit of each type: fixed pilot global certificate budget; high precision score/covariance replay; rep0 and first zero-strength panel per cell exact MOM/QP verification.",
+  "benchmark": "N=8,T=8192, separate seed; execution and runtime only; no risk-based selection.",
+  "no_manuscript_changes": true,
+  "no_new_application": true,
+  "no_optional_stopping": true
+}

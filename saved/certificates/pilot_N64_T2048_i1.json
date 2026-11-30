@@ -1,0 +1,27 @@
+{
+  "index": "N64_T2048_i1",
+  "panel": "N64_T2048_r0000",
+  "asset": 1,
+  "T": 2048,
+  "n0": 304,
+  "upper_decimal": "0.0204626376081187883642810432945728374",
+  "upper_binary_outward": 0.02046263760811879,
+  "global_lower": 0.01997522339134596,
+  "gap_upper": 0.0004874142167728309,
+  "target_1_over_T": 0.00048828125,
+  "passed": true,
+  "status": "certified",
+  "evaluations": 2613,
+  "remaining_boxes": 930,
+  "reductions": [
+    123,
+    77
+  ],
+  "seconds": 4.535328300000401,
+  "checkpoints": [],
+  "unchanged_candidate": true,
+  "original_K": true,
+  "scope": "one fixed observed pilot sample; no stochastic/global-in-sample-distribution certification",
+  "candidate_proxy_distance": 0.0,
+  "proxy_not_applied_to_program": true
+}

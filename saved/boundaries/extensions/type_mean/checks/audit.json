@@ -1,0 +1,122 @@
+{
+  "original_manuscript_files_checked": 131,
+  "original_changed": [],
+  "all_replications_retained": true,
+  "all_failures": [],
+  "duplicate_design_rows_at_N256": [
+    [
+      "root_minus_N256",
+      "critical_minus_N256"
+    ],
+    [
+      "root_plus_N256",
+      "critical_plus_N256"
+    ]
+  ],
+  "distinct_design_cells": 8,
+  "reported_rows": 10,
+  "diagnostic_status": "Exact-gain decomposition added after initial results, using only saved conditional draws; descriptive, not an additional prespecified significance test.",
+  "mathematical_status": "Internal derivation and self-audit; no independent external proof certification.",
+  "exact_gain_diagnostics": [
+    {
+      "case": "centered",
+      "N": 256,
+      "exact_gain_alignment": 0.0,
+      "exact_gain_compensated_I": -0.260625826109724,
+      "exact_gain_compensated_se": 0.007656202346877328,
+      "mean_noise_residual": 0.004761464131640864,
+      "mean_noise_residual_se": 0.007318251244111325,
+      "nonlinear_gain_difference": 0.0
+    },
+    {
+      "case": "root_minus",
+      "N": 256,
+      "exact_gain_alignment": 0.01470256866564085,
+      "exact_gain_compensated_I": -0.28768525569110437,
+      "exact_gain_compensated_se": 0.007863068542230551,
+      "mean_noise_residual": -0.016078659792340858,
+      "mean_noise_residual_se": 0.00733322042719463,
+      "nonlinear_gain_difference": 0.4376381889833255
+    },
+    {
+      "case": "root_plus",
+      "N": 256,
+      "exact_gain_alignment": -0.013838862828478432,
+      "exact_gain_compensated_I": -0.23285753922308278,
+      "exact_gain_compensated_se": 0.007443686460990365,
+      "mean_noise_residual": 0.026109926336668105,
+      "mean_noise_residual_se": 0.007315878104141987,
+      "nonlinear_gain_difference": -0.43649154605042106
+    },
+    {
+      "case": "critical_minus",
+      "N": 256,
+      "exact_gain_alignment": 0.01470256866564085,
+      "exact_gain_compensated_I": -0.28768525569110437,
+      "exact_gain_compensated_se": 0.007863068542230551,
+      "mean_noise_residual": -0.016078659792340858,
+      "mean_noise_residual_se": 0.00733322042719463,
+      "nonlinear_gain_difference": 0.4376381889833255
+    },
+    {
+      "case": "critical_plus",
+      "N": 256,
+      "exact_gain_alignment": -0.013838862828478432,
+      "exact_gain_compensated_I": -0.23285753922308278,
+      "exact_gain_compensated_se": 0.007443686460990365,
+      "mean_noise_residual": 0.026109926336668105,
+      "mean_noise_residual_se": 0.007315878104141987,
+      "nonlinear_gain_difference": -0.43649154605042106
+    },
+    {
+      "case": "centered",
+      "N": 4096,
+      "exact_gain_alignment": 0.0,
+      "exact_gain_compensated_I": -0.3263197451401011,
+      "exact_gain_compensated_se": 0.010369349305081118,
+      "mean_noise_residual": -0.003222941693556595,
+      "mean_noise_residual_se": 0.00999706430372344,
+      "nonlinear_gain_difference": 0.0
+    },
+    {
+      "case": "root_minus",
+      "N": 4096,
+      "exact_gain_alignment": -0.24081003362434006,
+      "exact_gain_compensated_I": -0.33762610072739085,
+      "exact_gain_compensated_se": 0.010547904133246558,
+      "mean_noise_residual": -0.01175483212095425,
+      "mean_noise_residual_se": 0.010005247501301075,
+      "nonlinear_gain_difference": 0.20432849241605483
+    },
+    {
+      "case": "root_plus",
+      "N": 4096,
+      "exact_gain_alignment": 0.24016945843523935,
+      "exact_gain_compensated_I": -0.31535950625465914,
+      "exact_gain_compensated_se": 0.010191769853820348,
+      "mean_noise_residual": 0.005243716894531316,
+      "mean_noise_residual_se": 0.009991573621088696,
+      "nonlinear_gain_difference": -0.20336858118959195
+    },
+    {
+      "case": "critical_minus",
+      "N": 4096,
+      "exact_gain_alignment": -0.48230786565654776,
+      "exact_gain_compensated_I": -0.347074583656067,
+      "exact_gain_compensated_se": 0.010724913389680698,
+      "mean_noise_residual": -0.020369866038450833,
+      "mean_noise_residual_se": 0.010016242902159567,
+      "nonlinear_gain_difference": 0.4096379424063427
+    },
+    {
+      "case": "critical_plus",
+      "N": 4096,
+      "exact_gain_alignment": 0.4797491229575519,
+      "exact_gain_compensated_I": -0.30694924504763044,
+      "exact_gain_compensated_se": 0.010017482314091022,
+      "mean_noise_residual": 0.013648487176478718,
+      "mean_noise_residual_se": 0.009988844195092224,
+      "nonlinear_gain_difference": -0.4058182790144409
+    }
+  ]
+}

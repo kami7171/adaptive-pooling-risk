@@ -1,0 +1,300 @@
+{
+  "version": "response-K-v1-isolated",
+  "status": "configuration implementation; statistical applicability conditional",
+  "eta_order": [
+    "beta",
+    "gamma",
+    "m",
+    "D"
+  ],
+  "theta_order": [
+    "beta",
+    "gamma",
+    "D"
+  ],
+  "f_star": 0.002,
+  "delta": 5e-06,
+  "lambda_start": 1.0,
+  "uniform_lambda_floor": 5.208333333333333e-06,
+  "AK": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0.998
+    ]
+  ],
+  "BK": [
+    0.95,
+    0.6,
+    1.5,
+    0.66,
+    -0.04,
+    -0.04,
+    4.0,
+    -0.005,
+    0.995,
+    0.999995
+  ],
+  "TH": [
+    0,
+    1,
+    3
+  ],
+  "THIDX": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "A3": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0.998
+    ]
+  ],
+  "B3": [
+    0.95,
+    0.6,
+    0.66,
+    -0.04,
+    -0.04,
+    -0.005,
+    0.995,
+    0.999995
+  ],
+  "AT": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0.998
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ]
+  ],
+  "BT": [
+    0.95,
+    0.6,
+    1.5,
+    0.66,
+    -0.04,
+    -0.04,
+    4.0,
+    -0.005,
+    0.995,
+    0.999995,
+    1.0
+  ],
+  "final_domain_note": "Full new K intersection H, H is last row; no inherited .45 or .95 face.",
+  "center_interval": [
+    0.01,
+    0.58
+  ],
+  "nuisance_anchor_beta_gamma_m": [
+    0.1,
+    0.1,
+    -0.5
+  ],
+  "nuisance_open_ball_radius": "strict slice anchor beta=gamma=.1,m=-.5 for every d in [.01,.58]",
+  "unchanged_guards": {
+    "gram": [
+      1e-07,
+      10000.0
+    ],
+    "log_variance": [
+      0.05,
+      20
+    ],
+    "covariance": [
+      1e-05,
+      100000000.0
+    ]
+  },
+  "guard_note": "Numerical guards retained, population interior conditions NOT certified.",
+  "source_rule": "positive finite y, f >= f_star; retain unsupported histories as failures, no clipping; population support not inferred",
+  "prerequisites": [
+    "positive finite y, finite f>=.002",
+    "initial lambda>=1/192000; actual start1",
+    "candidate in exact-decimal new K"
+  ],
+  "implementation_notes": [
+    "isolated copied runtime only",
+    "pilot/root boxes and positive rows loaded from identical config",
+    "all original scoring, MOM, center, covariance guards and final criteria unchanged"
+  ],
+  "not_authorized_or_run": [
+    "prediction comparison",
+    "main manuscript modification",
+    "new estimator",
+    "population support certification"
+  ],
+  "delta_exact": "1/200000",
+  "rhs_exact": "199999/200000",
+  "lambda_floor_exact": "1/192000",
+  "selection_rule": "prototype locked in previous design before new fits; .95 engineering ceiling is not estimated optimum",
+  "LOW": [
+    0.04,
+    0.04,
+    -4.0,
+    0.005
+  ],
+  "HIGH": [
+    0.95,
+    0.6,
+    1.5,
+    0.66
+  ]
+}

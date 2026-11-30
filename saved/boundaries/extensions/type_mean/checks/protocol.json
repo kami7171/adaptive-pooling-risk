@@ -1,0 +1,66 @@
+{
+  "status": "frozen before calculating any new comparison results",
+  "scope": "finite-N conditional Gaussian checks of the new type-mean expansion; not full dynamic experiments",
+  "seed": 2026111606,
+  "N": [
+    256,
+    4096
+  ],
+  "replications": 4096,
+  "batch": 64,
+  "base": {
+    "v": [
+      0.23873688450958622,
+      0.9605699474916976
+    ],
+    "omega": [
+      0.49386557581580376,
+      1.7112519032710956
+    ],
+    "chi": [
+      0.6445497618991317,
+      0.6912324729475916
+    ],
+    "a": [
+      1.3997784996559606,
+      1.3997784996559606
+    ]
+  },
+  "z": [
+    0.0,
+    0.0
+  ],
+  "cases": [
+    {
+      "name": "centered",
+      "regime": "root",
+      "offset": 0.0
+    },
+    {
+      "name": "root_minus",
+      "regime": "root",
+      "offset": -2.0
+    },
+    {
+      "name": "root_plus",
+      "regime": "root",
+      "offset": 2.0
+    },
+    {
+      "name": "critical_minus",
+      "regime": "critical",
+      "offset": -0.5
+    },
+    {
+      "name": "critical_plus",
+      "regime": "critical",
+      "offset": 0.5
+    }
+  ],
+  "design": "Equal types. Means are (offset,-offset)/sqrt(N) for root, and (offset,-offset)/N**0.25 for critical. Within each type balanced plus/minus residuals are chosen so sqrt(N)*mean(h_i**2)=a_g exactly. Thus total type dispersion is held fixed, not reselected after results.",
+  "pairing": "One independent target-normal stream per N, reused across all five predetermined mean configurations. Nuisance positive parts integrated conditionally on all target errors. Actual shared MOM, including zero, is recomputed for each configuration.",
+  "intervals": "Pointwise 95% normal Monte Carlo intervals and 95% Bonferroni normal intervals across all 20 primary individual/group risk differences. Diagnostic compensated quantities get MCSE and pointwise intervals only. These are simulation-precision intervals, not model confidence intervals.",
+  "retain": "All repetitions and cells, failures, square and cross terms, actual zero probability, compensated individual increment, mean-strength alignment and group bias.",
+  "stop": "No extra replications, seeds, sample sizes, parameter tuning or full dynamic experiments to rescue a sign.",
+  "provenance": "Covariance centers reused from the existing certified dynamic base. Simulated Gaussian local inputs use their population values as the fixed-N limiting experiment, not oracle replacements inside a finite-T estimator."
+}

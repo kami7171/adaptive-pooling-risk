@@ -1,0 +1,50 @@
+[
+  {
+    "N": 64,
+    "T": 2048,
+    "unit": 0,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 64,
+    "T": 2048,
+    "unit": 1,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 64,
+    "T": 8192,
+    "unit": 0,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 64,
+    "T": 8192,
+    "unit": 1,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 256,
+    "T": 2048,
+    "unit": 0,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 256,
+    "T": 2048,
+    "unit": 1,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 256,
+    "T": 8192,
+    "unit": 0,
+    "status": "CERTIFIED_FIXED_INPUT"
+  },
+  {
+    "N": 256,
+    "T": 8192,
+    "unit": 1,
+    "status": "CERTIFIED_FIXED_INPUT"
+  }
+]

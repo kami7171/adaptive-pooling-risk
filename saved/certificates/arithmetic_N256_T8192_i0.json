@@ -1,0 +1,57 @@
+{
+  "N": 256,
+  "T": 8192,
+  "rep": 0,
+  "unit": 0,
+  "first": {
+    "scoring_error_bound": 6.616003707193617e-16,
+    "raw_radius_bound": 4.0048558887649807e-16,
+    "KKT_support": [],
+    "gram_inverse_residual_bound": 1.7268985348519795e-15,
+    "gram_inverse_norm_bound": 236.30655503987535,
+    "gram_norm_bound": 1.0469882453003596,
+    "minimum_filter_lower": "0.771056226699344465078778990991853616",
+    "input_feasibility": {
+      "exactly_feasible": true,
+      "violations": [],
+      "diagnostic_repair_distance_upper": 0.0,
+      "input_was_not_changed": true
+    },
+    "saved_output_feasibility": {
+      "exactly_feasible": true,
+      "violations": [],
+      "diagnostic_repair_distance_upper": 0.0,
+      "input_was_not_changed": true
+    }
+  },
+  "second": {
+    "scoring_error_bound": 2.314523220390242e-16,
+    "raw_radius_bound": 3.470072259906173e-17,
+    "KKT_support": [],
+    "gram_inverse_residual_bound": 6.61975221981413e-16,
+    "gram_inverse_norm_bound": 255.13904093166775,
+    "gram_norm_bound": 1.0448289875311065,
+    "minimum_filter_lower": "0.771984523410669611730962310660465024",
+    "input_feasibility": {
+      "exactly_feasible": true,
+      "violations": [],
+      "diagnostic_repair_distance_upper": 0.0,
+      "input_was_not_changed": true
+    },
+    "saved_output_feasibility": {
+      "exactly_feasible": true,
+      "violations": [],
+      "diagnostic_repair_distance_upper": 0.0,
+      "input_was_not_changed": true
+    }
+  },
+  "covariance": {
+    "covariance_frobenius_error_bound": 1.2587870268179105e-14,
+    "all_spectral_and_variance_guards_certified_inactive": true,
+    "variance_interval": [
+      "0.0100622566280877884239056976219948856",
+      "0.0100622566280877884239056976219949798"
+    ]
+  },
+  "status": "CERTIFIED_FIXED_INPUT"
+}

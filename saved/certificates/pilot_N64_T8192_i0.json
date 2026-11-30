@@ -1,0 +1,27 @@
+{
+  "index": "N64_T8192_i0",
+  "panel": "N64_T8192_r0000",
+  "asset": 0,
+  "T": 8192,
+  "n0": 861,
+  "upper_decimal": "0.00502336968112002402845001718922763670",
+  "upper_binary_outward": 0.005023369681120025,
+  "global_lower": 0.004901381247863953,
+  "gap_upper": 0.00012198843325607162,
+  "target_1_over_T": 0.0001220703125,
+  "passed": true,
+  "status": "certified",
+  "evaluations": 4431,
+  "remaining_boxes": 1301,
+  "reductions": [
+    441,
+    339
+  ],
+  "seconds": 20.500945500010857,
+  "checkpoints": [],
+  "unchanged_candidate": true,
+  "original_K": true,
+  "scope": "one fixed observed pilot sample; no stochastic/global-in-sample-distribution certification",
+  "candidate_proxy_distance": 0.0,
+  "proxy_not_applied_to_program": true
+}

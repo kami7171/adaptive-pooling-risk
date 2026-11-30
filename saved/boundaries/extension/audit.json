@@ -1,0 +1,10 @@
+{
+  "reflection_max_error": 8.881784197001252e-16,
+  "KKT_max_error": 7.771561172376096e-16,
+  "QP_objective_max_difference": 0.0,
+  "old_binding_reduction": true,
+  "zero_coupling": true,
+  "all_27_saved_cells_recomputed_from_replicate_summaries": true,
+  "risk_decomposition_max_roundoff": 8.881784197001252e-16,
+  "scope": "deterministic checks and saved-summary replay; no fresh scientific run, no independent external proof certification"
+}

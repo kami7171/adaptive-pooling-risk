@@ -1,0 +1,146 @@
+[
+  {
+    "qD": 0.1,
+    "D_P": 0.18000000000000002,
+    "diag": {
+      "mode": "enumerated",
+      "support": [
+        2,
+        10
+      ],
+      "kkt": 4.279244335872347e-14,
+      "repair": 5.735900399055955e-14,
+      "max_violation": -2.1094237467877974e-14,
+      "upper_violation": -2.0206059048177846e-14,
+      "min_multiplier": 0.22189804950008196,
+      "clip": 1,
+      "boundary_rounding": 0
+    },
+    "exact_reference": {
+      "support": [
+        2,
+        10
+      ],
+      "error": 5.735213032497007e-14,
+      "target_error": 2.1094237467877975e-17,
+      "exact_feasible": true,
+      "exact_KKT": true
+    }
+  },
+  {
+    "qD": 0.18,
+    "D_P": 0.18000000000000002,
+    "diag": {
+      "mode": "enumerated",
+      "support": [
+        2,
+        10
+      ],
+      "kkt": 4.279244335872347e-14,
+      "repair": 5.735900399055955e-14,
+      "max_violation": -2.1094237467877974e-14,
+      "upper_violation": -2.0206059048177846e-14,
+      "min_multiplier": 0.22189804950008196,
+      "clip": 0,
+      "boundary_rounding": 1
+    },
+    "exact_reference": {
+      "support": [
+        2,
+        10
+      ],
+      "error": 5.735213032497007e-14,
+      "target_error": 2.1094237467877975e-17,
+      "exact_feasible": true,
+      "exact_KKT": true
+    }
+  },
+  {
+    "qD": 0.4,
+    "D_P": 0.4,
+    "diag": {
+      "mode": "enumerated",
+      "support": [
+        2,
+        10
+      ],
+      "kkt": 6.58589930607513e-14,
+      "repair": 8.984081962329076e-14,
+      "max_violation": -2.098321516541546e-14,
+      "upper_violation": -2.0206059048177846e-14,
+      "min_multiplier": 0.2934764792656942,
+      "clip": 0,
+      "boundary_rounding": 0
+    },
+    "exact_reference": {
+      "support": [
+        2,
+        10
+      ],
+      "error": 8.983674562916509e-14,
+      "target_error": 0.0,
+      "exact_feasible": true,
+      "exact_KKT": true
+    }
+  },
+  {
+    "qD": 0.58,
+    "D_P": 0.58,
+    "diag": {
+      "mode": "enumerated",
+      "support": [
+        2,
+        5,
+        10
+      ],
+      "kkt": 2.7043327028490225e-13,
+      "repair": 3.813689261011455e-13,
+      "max_violation": -2.0039525594484076e-14,
+      "upper_violation": -1.999789223106063e-14,
+      "min_multiplier": 0.08035317696766175,
+      "clip": 0,
+      "boundary_rounding": 0
+    },
+    "exact_reference": {
+      "support": [
+        2,
+        5,
+        10
+      ],
+      "error": 3.814052839560658e-13,
+      "target_error": 0.0,
+      "exact_feasible": true,
+      "exact_KKT": true
+    }
+  },
+  {
+    "qD": 0.7,
+    "D_P": 0.58,
+    "diag": {
+      "mode": "enumerated",
+      "support": [
+        2,
+        5,
+        10
+      ],
+      "kkt": 2.7043327028490225e-13,
+      "repair": 3.813689261011455e-13,
+      "max_violation": -2.0039525594484076e-14,
+      "upper_violation": -1.999789223106063e-14,
+      "min_multiplier": 0.08035317696766175,
+      "clip": 1,
+      "boundary_rounding": 0
+    },
+    "exact_reference": {
+      "support": [
+        2,
+        5,
+        10
+      ],
+      "error": 3.8139845508915176e-13,
+      "target_error": 3.996802888650564e-17,
+      "exact_feasible": true,
+      "exact_KKT": true
+    }
+  }
+]

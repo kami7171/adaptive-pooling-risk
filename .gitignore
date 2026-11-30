@@ -1,0 +1,16 @@
+# Local inputs, outputs and environments
+/.venv*/
+/inputs/
+/data/
+/runs/
+__pycache__/
+*.py[cod]
+*.nb[ci]
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.npz
+!/saved/dynamic/fits/*.npz

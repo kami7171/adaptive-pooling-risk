@@ -1,0 +1,40 @@
+{
+  "title": "Target-preserving feasible slice comparator: limited additional analysis",
+  "status": "New analysis of an existing experiment; not retrospectively preregistered; original joint/pre-update results were already known",
+  "original_protocol": "saved/dynamic/protocol.json",
+  "cells": [
+    [
+      64,
+      2048
+    ],
+    [
+      64,
+      8192
+    ],
+    [
+      256,
+      2048
+    ],
+    [
+      256,
+      8192
+    ]
+  ],
+  "replications_per_cell": 512,
+  "inputs": "All 2048 saved NPZ carriers: U,M,mu,tau,q,post,truth. No refit, data generation, seed change or new tuning.",
+  "comparator": "D_P=clip(saved q_D,.18,.58); nuisance Mahalanobis projection on the original Theta slice with same estimated M (explicit symmetric interpretation).",
+  "interval": [
+    0.18,
+    0.58
+  ],
+  "interval_origin": "Original D4/strength center interval, unchanged",
+  "solver": "Deterministic halfspace KKT fast path, then lexicographic independent active-set enumeration in dimension 3. Unique minimizer. Outward feasibility check and target-fixed nuisance repair toward (.12,.12,0) only at roundoff scale.",
+  "primary_family": "Eight paired mean differences: joint minus feasible comparator, individual target MSE and group-mean target MSE in each of four cells",
+  "scale": "NT times target risks and paired differences, with raw MSE also saved",
+  "uncertainty": "Panel-level sample SD/sqrt(512); approximate 95% simultaneous two-sided Bonferroni t intervals with df=511, cutoff t_(1-.05/(2*8)). No confirmatory interpretation for post hoc choice of comparator.",
+  "descriptive": "T times beta,gamma,m coordinate MSEs, and T times mean change in original half-quadratic penalized criterion (P minus joint); no inferential family or optimality claim for nuisance outcomes.",
+  "diagnostics": "Target clipping rows/panels, q reconstruction, zero branch, complete feasibility, KKT residual, roundoff repair, q target-risk equality.",
+  "failure_policy": "Keep all 512 panels per cell. Record every error and repair. No dropping, replacement, increased repetitions or parameter changes. Numerical code corrections must be logged and use identical inputs.",
+  "exact_audit": "Rep0 and first saved zero-strength panel in each cell, all rows; exact dyadic carrier covariance interpretation. Deterministic domain/clipping checks at fixed below/above-interval targets are implementation checks, not new statistical configurations.",
+  "scope": "One comparator, one proposition and proof, one main table, conditional-response interpretation. No other method or application extensions."
+}

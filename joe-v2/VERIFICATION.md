@@ -1,0 +1,5 @@
+# Verification of the submission exhibits
+
+The December 2026 release was tested with CPython 3.12.14 and the pinned requirements on Windows. The display rebuild matched 22 exhibit files and the 18 numerical entries in the inline restatement table. The saved numerical replay ran nine commands and matched 17 outputs. This includes the 2,048-panel displacement check, the finite-network comparisons, guard-branch tests, and scoring the matched portfolio analyses from the released aggregates. The stock evidence keeps the zero-crossing roster intervals and the adverse dispersion and sector results.
+
+When the reference display files are compared, line endings in TeX and the creation date in one vector figure can differ. Use the pinned renderer and fonts for exact PDF comparison. The software records the comparisons in verification.json in the requested output directory. End-to-end Monte Carlo and refitting of licensed market inputs were not rerun to prepare this release. The private stock histories can be rebuilt with locally obtained data. The synthetic raw directories are distributed separately for path-level checks.

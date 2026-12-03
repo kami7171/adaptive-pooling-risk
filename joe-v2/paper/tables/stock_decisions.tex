@@ -1,0 +1,23 @@
+\begin{tabular}{@{}lrrrr@{}}\toprule
+& Funded & Sector & \multicolumn{2}{c}{Dispersion} \\
+\cmidrule(l){4-5}
+Forecast & QLIKE & MAE (bp) & MAE (bp) & QLIKE \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Preserve P's sector blocks}} \\
+\quad P, trailing correlations & $0.1816$ & $366.2$ & $154.1$ & $0.0902$ \\
+\quad Half the funded adjustment & $0.1612$ & $366.2$ & $164.3$ & $0.1048$ \\
+\quad Full funded adjustment & $0.1570$ & $366.2$ & $207.4$ & $0.3118$ \\
+\quad Stop at the dispersion forecast & $0.1647$ & $366.2$ & $149.7$ & $0.0874$ \\
+\quad Use the trailing mean fraction & $0.1658$ & $366.2$ & $156.9$ & $0.0948$ \\
+\addlinespace[.5ex]
+\multicolumn{5}{@{}l}{\emph{Allow sector blocks to move}} \\
+\quad Full adjustment, release sectors & $0.1570$ & $364.3$ & $159.5$ & $0.0982$ \\
+\quad Unrestricted covariance HAR & $0.1570$ & $368.1$ & $147.4$ & $0.0804$ \\
+\addlinespace[.5ex]
+\multicolumn{5}{@{}l}{\emph{Separate target forecasts}} \\
+\quad Separate direct HAR forecasts & $0.1581$ & \textemdash & $156.7$ & $0.0857$ \\
+\addlinespace[.5ex]
+\multicolumn{5}{@{}l}{\emph{Full adjustment, released minus fixed sector blocks}} \\
+\quad Paired change & $0$ & $-1.9$ & $-47.9$ & $-0.2136$ \\
+\quad\small 95\% interval & \textemdash & {\small $[-9.2,\,5.4]$} & {\small $[-63.3,\,-32.5]$} & {\small $[-0.3740,\,-0.0532]$} \\
+\bottomrule\end{tabular}

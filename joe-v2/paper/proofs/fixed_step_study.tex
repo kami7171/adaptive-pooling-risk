@@ -1,0 +1,28 @@
+\clearpage
+\subsection*{Constant fractions at matched portfolio accuracy}
+\hypertarget{audit.fraction}{}Write $Q(a),M(a)$ for funded QLIKE and dispersion MAE at fixed fraction $a$, and $Q_s,M_s$ for the daily rule's losses. Of 1,464 evaluation dates, the daily rule stops at P on 700, moves partway on 493 and reaches the feasible target on 271. Minimizing $M(a)$ subject to $Q(a)\le Q_s$ over integer percentages on the 251 dates in 2018 selects 44\%. On the later dates this fixed fraction scores $(0.16273,161.40)$, compared with $(0.16469,149.74)$ for the daily rule (MAE in bp). Fixed minus daily is $-0.00196$ $[-0.00847,0.00516]$ in QLIKE and $+11.66$ $[5.36,20.40]$ bp in MAE using paired 63-day blocks.
+
+\hypertarget{audit.steps}{}For the first half step from P, the QLIKE reduction is 0.0203 $[0.0084,0.0323]$ and the dispersion MAE increase is 10.2 bp $[2.3,18.1]$. For the remaining half step these changes are 0.0042 $[-0.0041,0.0125]$ and 43.1 bp $[29.3,56.9]$. Relative to the trailing fraction, the daily rule changes QLIKE by $-0.0011$ $[-0.0057,0.0034]$ and reduces dispersion MAE by 7.1 bp $[3.0,11.2]$ (pointwise 95\% HAC intervals, 20 lags for both comparisons). Its dispersion MAE is 4.4 bp below P's in point estimates.
+
+Giving constant fractions the evaluation outcomes yields a stronger historical benchmark. Minimizing $M(a)-M_s$ subject to the observed funded constraint gives $+9.34$ bp at 38\% on the integer grid. Over all $a\in[0,1]$ it gives $+9.08$ bp at the unique funded-loss crossing, 37.215\%. We bounded the continuous minimum by allowing each day's forecast to take its best value within a subinterval of fractions, pruning subintervals whose lower bounds violate the constraint or exceed a feasible objective. Two independent calculations agree within 0.002 bp. The replication note gives the bounds and a separate check using one-sided derivatives at dispersion-loss kinks.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.96\linewidth]{tables/fixed_steps.pdf}
+\caption{Fixed minus daily forecast loss on the same 1,464 dates. Negative differences favor the fixed fraction. The circle marks the 2018 choice. Each shaded band uses the same critical value across both outcomes and all 101 integer percentages.}\label{fig:fixedsteps}
+\end{figure}
+
+We calculated approximate 95\% simultaneous bands for both loss differences at all 101 fractions, using the maximum absolute standardized deviation in 4,000 paired circular block resamples. We sampled blocks separately inside the two contiguous histories (252 and 1,212 dates). To obtain a lower bound on the minimum dispersion gap, retain each fraction whose lower funded endpoint is at or below zero and take the smallest lower dispersion endpoint among them. This gives $+0.25$ bp with 20-day blocks and $-0.94$ bp with 63-day blocks. In the latter case 17 fractions remain compatible with matching or improving both scores. No fraction's upper funded endpoint is at or below zero under either block length, so the upper bound on the constrained minimum is unbounded. The bands cover the discrete menu. The continuous calculation concerns the observed histories.
+
+\paragraph{Sensitivity to a restated Form 13F disclosure.}
+The \href{https://www.sec.gov/Archives/edgar/data/1081019/000108101924000017/0001081019-24-000017-index.htm}{November 2024 filing} and its \href{https://www.sec.gov/Archives/edgar/data/1081019/000108101925000010/0001081019-25-000010-index.htm}{April 2025 restatement} report identical share counts across all 39 matched stocks, but revised dollar values at six holdings shift normalized portfolio weights by a half-sum of absolute changes equal to 29.49 percentage points while leaving membership of both 19-stock calibration lists unchanged. Keeping year-start weights in our primary evaluation, Table~\ref{tab:amendbook} compares a parallel book that adopts the restated weights starting with the first full monthly fit after publication across all 169 trading days in May--December 2025 (using the same P row fits while recomputing direct HAR forecasts, feasible targets, and realized outcomes for each book).
+\begin{table}[htbp]\centering\small
+\caption{Effect of a disclosed weight revision on the fixed 44\% rule relative to the daily stop}\label{tab:amendbook}
+\begin{tabular}{lrr}\toprule
+Book and comparison & Funded QLIKE & Dispersion MAE (bp)\\\midrule
+Year-start disclosure & $+0.0391$ $[0.0209,0.0572]$ & $-4.33$ $[-11.31,2.64]$\\
+Restated disclosure & $+0.0353$ $[0.0185,0.0520]$ & $-6.87$ $[-17.60,3.85]$\\
+Change in the rule gap & $-0.0038$ $[-0.0095,0.0019]$ & $-2.54$ $[-8.43,3.35]$\\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.94\linewidth}\small Fixed minus daily on the same 169 dates, with pointwise paired HAC(20) intervals in brackets; Row 3 scores the within-date difference between the two rule gaps using each book's own realized portfolio and dispersion. Although the restatement was public at those forecast origins, this sensitivity check was selected retrospectively.\end{minipage}
+\end{table}
+Point estimates in both books favor the daily stop on funded QLIKE and the fixed 44\% rule on dispersion MAE (with dispersion intervals spanning zero); restating reference weights redefines the target portfolio rather than measuring trading returns from adopting either forecast rule.

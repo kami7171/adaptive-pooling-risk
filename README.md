@@ -1,4 +1,11 @@
-# Replication materials for Constraint Enforcement after Adaptive Pooling: Individual and Aggregate Risk Trade-offs
+# Replication materials for Enforcing Constraints after Adaptive Pooling: Estimation Risk in Dynamic Panels
+
+For the revised article by Chengwen Tu and Xiaofei Xu, start with the [current edition and commands](joe-v2/README.md). The [current data-access and refitting guide](joe-v2/DATA_AND_REFIT.md) identifies the licensed inputs.
+
+## First preprint
+
+The original workflow below uses the first preprint's exhibit numbers and remains runnable from the repository root. Its original release is preserved at [8201097](https://github.com/kami7171/adaptive-pooling-risk/tree/8201097b4365d068a62b00aad8e1b20a0bd0e870).
+
 
 These files accompany *Constraint Enforcement after Adaptive Pooling: Individual and Aggregate Risk Trade-offs*, by Chengwen Tu and Xiaofei Xu. Table and section numbers refer to the 35-page merged manuscript dated 30 November 2026 and its accompanying appendices. See the [exhibit index](docs/EXHIBITS.md) for a file-by-file guide and the [verification record](docs/VERIFICATION.md) for the runs checked for this distribution.
 

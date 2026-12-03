@@ -1,0 +1,1 @@
+Run `python -B replication/replay.py --out run-saved` from the edition root. The program checks the distributed study archive digests and compares 17 numerical outputs. See the [edition README](../README.md) and [data and refitting](../DATA_AND_REFIT.md).
